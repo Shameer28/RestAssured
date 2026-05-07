@@ -1,0 +1,12 @@
+GET_API\Demo_02_Status.class
+DATA_PARAM\Demo_02_DataProvider.class
+GET_API\Get_Exercise.class
+POST_API\Demo_02_Param_JSON.class
+DATA_PARAM\Demo_01_Excel_Sheet.class
+GET_API\Demo_05_JSON.class
+GET_API\Demo_03_Values.class
+GET_API\Demo_07_XML.class
+GET_API\Demo_06_JSON.class
+POST_API\Demo_01_JSON.class
+GET_API\Demo_01.class
+GET_API\Demo_04_Headers.class

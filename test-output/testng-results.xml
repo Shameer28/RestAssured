@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T16:42:39 BST" name="Default suite" finished-at="2026-05-07T16:42:44 BST" duration-ms="4739">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T16:42:39 BST" name="Default test" finished-at="2026-05-07T16:42:44 BST" duration-ms="4739">
+      <class name="POST_API.Demo_04_Data_Provider">
+        <test-method signature="f(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:POST_API.Demo_04_Data_Provider@3c9754d8]" started-at="2026-05-07T16:42:39 BST" name="f" data-provider="data" finished-at="2026-05-07T16:42:44 BST" duration-ms="4365" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mahambutt982@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Maham]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Butt]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[NHS Admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method signature="f(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:POST_API.Demo_04_Data_Provider@3c9754d8]" started-at="2026-05-07T16:42:44 BST" name="f" data-provider="data" finished-at="2026-05-07T16:42:44 BST" duration-ms="289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[shameer_rules@hotmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Shameer]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Dar]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Test Engineer]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+      </class> <!-- POST_API.Demo_04_Data_Provider -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
