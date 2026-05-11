@@ -4,99 +4,162 @@
   <artifactId>com.restassured</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <dependencies>
-  <!-- Cucumber Java: Core Cucumber BDD support for Java -->
-<dependency>
-    <groupId>io.cucumber</groupId>
-    <artifactId>cucumber-java</artifactId>
-    <version>7.12.1</version>
-    <scope>compile</scope>
-</dependency>
-<!-- Cucumber JUnit: Run Cucumber tests with JUnit -->
-<dependency>
-    <groupId>io.cucumber</groupId>
-    <artifactId>cucumber-junit</artifactId>
-    <version>7.12.1</version>
-    <scope>test</scope>
-</dependency>
-<!-- Cucumber TestNG: Run Cucumber tests with TestNG -->
-<dependency>
-    <groupId>io.cucumber</groupId>
-    <artifactId>cucumber-testng</artifactId>
-    <version>7.34.1</version>
-    <scope>compile</scope>
-</dependency>
-<!-- Selenium Java: Selenium WebDriver for browser automation -->
-<dependency>
-    <groupId>org.seleniumhq.selenium</groupId>
-    <artifactId>selenium-java</artifactId>
-    <version>4.40.0</version>
-    <scope>compile</scope>
-</dependency>
-<!-- WebDriverManager: Automatic driver management for Selenium -->
-<dependency>
-<groupId>io.github.bonigarcia</groupId>
-<artifactId>webdrivermanager</artifactId>
-<version>6.1.0</version>
-</dependency>
-<!-- org.json: JSON Object parsing and handling -->
-<dependency>
-    <groupId>org.json</groupId>
-    <artifactId>json</artifactId>
-    <version>20240303</version>
-</dependency>
+    <!-- Cucumber Java: Core Cucumber BDD support for Java -->
+    <!-- Provides the main Cucumber BDD framework for Java projects -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-java</artifactId>
+      <version>7.12.1</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <!-- Cucumber JUnit: Run Cucumber tests with JUnit -->
+    <!-- Allows running Cucumber feature files using JUnit -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-junit</artifactId>
+      <version>7.12.1</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- Cucumber TestNG: Run Cucumber tests with TestNG -->
+    <!-- Allows running Cucumber feature files using TestNG -->
+    <dependency>
+      <groupId>io.cucumber</groupId>
+      <artifactId>cucumber-testng</artifactId>
+      <version>7.34.1</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <!-- Selenium Java: Selenium WebDriver for browser automation -->
+    <!-- Enables browser automation for UI testing -->
+    <dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.40.0</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <!-- WebDriverManager: Automatic driver management for Selenium -->
+    <!-- Automatically manages browser drivers for Selenium -->
+    <dependency>
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>6.1.0</version>
+    </dependency>
+
+    <!-- org.json: JSON Object parsing and handling -->
+    <!-- Provides classes for parsing and creating JSON objects -->
+    <dependency>
+      <groupId>org.json</groupId>
+      <artifactId>json</artifactId>
+      <version>20240303</version>
+    </dependency>
+
     <!-- Apache POI OOXML: Read/write Excel (XLSX) files -->
+    <!-- Enables reading and writing of Excel XLSX files -->
     <dependency>
-        <groupId>org.apache.poi</groupId>
-        <artifactId>poi-ooxml</artifactId>
-        <version>5.2.5</version>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml</artifactId>
+      <version>5.2.5</version>
     </dependency>
+
     <!-- Apache POI OOXML Full: Full set of POI dependencies for advanced Excel features -->
+    <!-- Provides advanced Excel features and dependencies for POI -->
     <dependency>
-        <groupId>org.apache.poi</groupId>
-        <artifactId>poi-ooxml-full</artifactId>
-        <version>5.2.5</version>
+      <groupId>org.apache.poi</groupId>
+      <artifactId>poi-ooxml-full</artifactId>
+      <version>5.2.5</version>
     </dependency>
-     <!-- TestNG: Testing framework for Java -->
-     <dependency>
+
+    <!-- TestNG: Testing framework for Java -->
+    <!-- Used for writing and running unit and integration tests -->
+    <dependency>
       <groupId>org.testng</groupId>
       <artifactId>testng</artifactId>
       <version>7.9.0</version>
       <scope>test</scope>
     </dependency>
+
     <!-- Rest Assured: API testing library -->
-<dependency>
-    <groupId>io.rest-assured</groupId>
-    <artifactId>rest-assured</artifactId>
-    <version>6.0.0</version>
-    <scope>test</scope>
-</dependency>
-<!-- Rest Assured JSON Path: JSONPath support for Rest Assured -->
- <dependency>
-     <groupId>io.rest-assured</groupId>
-     <artifactId>json-path</artifactId>
-     <version>6.0.0</version>
-     <scope>test</scope>
- </dependency>
+    <!-- Used for testing REST APIs in Java -->
+    <dependency>
+      <groupId>io.rest-assured</groupId>
+      <artifactId>rest-assured</artifactId>
+      <version>6.0.0</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- Rest Assured JSON Path: JSONPath support for Rest Assured -->
+    <!-- Enables JSONPath queries in Rest Assured tests -->
+    <dependency>
+      <groupId>io.rest-assured</groupId>
+      <artifactId>json-path</artifactId>
+      <version>6.0.0</version>
+      <scope>test</scope>
+    </dependency>
+
     <!-- Jackson Databind: Required for Rest Assured JSON mapping -->
+    <!-- Provides data binding between JSON and Java objects (POJOs) -->
     <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-databind</artifactId>
-        <version>2.17.1</version>
-        <scope>test</scope>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>2.17.1</version>
+      <scope>test</scope>
     </dependency>
+
     <!-- Jackson Core: Core library for Jackson JSON processor -->
+    <!-- Core functionality for Jackson JSON processing -->
     <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-core</artifactId>
-        <version>2.17.1</version>
-        <scope>test</scope>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-core</artifactId>
+      <version>2.17.1</version>
+      <scope>test</scope>
     </dependency>
+
     <!-- Jackson Annotations: Standard Jackson annotations -->
+    <!-- Provides standard annotations for Jackson JSON mapping -->
     <dependency>
-        <groupId>com.fasterxml.jackson.core</groupId>
-        <artifactId>jackson-annotations</artifactId>
-        <version>2.17.1</version>
-        <scope>test</scope>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-annotations</artifactId>
+      <version>2.17.1</version>
+      <scope>test</scope>
     </dependency>
-</dependencies>
+
+    <!-- WireMock: WireMock Dependency For Simulating APIs -->
+    <!-- Used to mock and simulate HTTP APIs for testing -->
+    <dependency>
+      <groupId>com.github.tomakehurst</groupId>
+      <artifactId>wiremock-jre8</artifactId>
+      <version>2.35.0</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- JUnit Jupiter API: JUnit 5 API for writing tests -->
+    <!-- Provides the API for writing JUnit 5 tests -->
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter-api</artifactId>
+      <version>5.9.3</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- JUnit Jupiter Engine: JUnit 5 test engine -->
+    <!-- Provides the runtime engine for executing JUnit 5 tests -->
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter-engine</artifactId>
+      <version>5.9.3</version>
+      <scope>test</scope>
+    </dependency>
+
+    <!-- JUnit Platform Launcher: Launches JUnit Platform -->
+    <!-- Used to launch the JUnit Platform for running tests -->
+    <dependency>
+      <groupId>org.junit.platform</groupId>
+      <artifactId>junit-platform-launcher</artifactId>
+      <version>1.9.3</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
 </project>

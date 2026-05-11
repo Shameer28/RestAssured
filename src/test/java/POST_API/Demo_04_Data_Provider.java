@@ -9,39 +9,53 @@ import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
+// This class demonstrates using TestNG DataProvider with a REST-assured POST request
 public class Demo_04_Data_Provider {
 
-	@DataProvider(name = "data")
-	public Object[][] getData() {
-		Object dataSet[][] = new Object[][] { { "mahambutt982@gmail.com", "Maham", "Butt", "NHS Admin" },
-				{ "shameer_rules@hotmail.com", "Shameer", "Dar", "Test Engineer" } };
-		return dataSet;
-	}
+			// DataProvider supplies test data sets to the test method
+			@DataProvider(name = "data")
+			public Object[][] getData() {
+				Object dataSet[][] = new Object[][] {
+					{ "mahambutt982@gmail.com", "Maham", "Butt", "NHS Admin" },
+					{ "shameer_rules@hotmail.com", "Shameer", "Dar", "Test Engineer" }
+				};
+				return dataSet;
+			}
 
-	@Test(dataProvider = "data")
-	public void f(String email, String firstName, String lastName, String jobTitle) {
-		RestAssured.baseURI = "https://dotesthere.com/api";
+			// Test method that receives data from DataProvider
+			@Test(dataProvider = "data")
+			public void f(String email, String firstName, String lastName, String jobTitle) {
+				// Set the base URI for the API
+				RestAssured.baseURI = "https://dotesthere.com/api";
 
-		RequestSpecification req = RestAssured.given();
+				// Create a request specification
+				RequestSpecification req = RestAssured.given();
 
-		req.header("Content-Type", "application/json");
+				// Set the request header to JSON
+				req.header("Content-Type", "application/json");
 
-		JSONObject jsonObjectParam = new JSONObject();
+				// Create a JSON object for the request body
+				JSONObject jsonObjectParam = new JSONObject();
 
-		jsonObjectParam.put("email", email);
-		jsonObjectParam.put("first_name", firstName);
-		jsonObjectParam.put("last_name", lastName);
-		jsonObjectParam.put("job", jobTitle);
+				// Add parameters to the JSON object
+				jsonObjectParam.put("email", email);
+				jsonObjectParam.put("first_name", firstName);
+				jsonObjectParam.put("last_name", lastName);
+				jsonObjectParam.put("job", jobTitle);
 
-		req.body(jsonObjectParam.toString());
+				// Attach the JSON body to the request
+				req.body(jsonObjectParam.toString());
 
-		Response res = req.post("/users");
+				// Send the POST request to /users endpoint
+				Response res = req.post("/users");
 
-		System.out.println(res.getBody().asPrettyString());
+				// Print the response body
+				System.out.println(res.getBody().asPrettyString());
 
-		int statusCode = res.getStatusCode();
+				// Get the status code from the response
+				int statusCode = res.getStatusCode();
 
-		Assert.assertEquals(statusCode, 201);
-
-	}
+				// Assert that the status code is 201 (Created)
+				Assert.assertEquals(statusCode, 201);
+			}
 }

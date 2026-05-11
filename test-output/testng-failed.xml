@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="POST_API.Demo_04_Data_Provider">
+      <class name="Serialization_POJO.Pojo_Tester_TestNg">
         <methods>
-          <include name="f" invocation-numbers="0 1"/>
+          <include name="de_Serialization_GetMethod"/>
         </methods>
-      </class> <!-- POST_API.Demo_04_Data_Provider -->
+      </class> <!-- Serialization_POJO.Pojo_Tester_TestNg -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
